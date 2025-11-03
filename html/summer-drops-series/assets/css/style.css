@@ -34,6 +34,7 @@ span {
     --main-blue: #5DB2DD;
     --main-pink: #D7075B;
     --light-pink: #F7859D;
+    --main-green:#0dab62;
 }
 
 .text-center {
@@ -196,7 +197,7 @@ img {
 
 .all-products .sub b {
     background: rgb(224, 199, 139);
-    background: linear-gradient(45deg, var(--main-pink) 30%, rgb(255 255 255 / 10%) 100%);
+    background: linear-gradient(45deg, var(--light-pink) 30%, rgb(255 255 255 / 10%) 100%);
 }
 
 .all-products-grid {
@@ -893,7 +894,7 @@ img.image-badge {
 }
 
 .how-to-prepare .steps p span {
-    color: var(--main-red);
+    color: var(--main-pink);
     font-weight: bold;
     font-size: 35px;
     font-family: "Oswald", sans-serif;
@@ -956,7 +957,7 @@ img.image-badge {
 }
 
 .offer {
-    border: 3px solid var(--main-pink);
+    border: 3px solid var(--main-green);
     border-radius: 8px;
     position: relative;
     text-align: center;
@@ -966,7 +967,7 @@ img.image-badge {
     color: white;
     font-size: 15px;
     text-transform: uppercase;
-    background-color: var(--main-pink);
+    background-color: var(--main-green);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -985,7 +986,7 @@ img.image-badge {
 
 .offer .discount {
     color: white;
-    background-color: var(--light-pink);
+    background-color: var(--main-green);
     font-size: 25px;
     display: inline-block;
     position: absolute;
@@ -1128,7 +1129,7 @@ img.image-badge {
     }
 
     .hero .hero-content {
-        top: 50%;
+        top: 35%;
         left: 28%;
     }
 
@@ -1178,10 +1179,10 @@ img.image-badge {
     }
 
     .cta-banner-best-seller img.image-badge {
-        top: 5%;
-        left: 10%;
-        width: 90px !important;
-        height: 90px !important;
+        top: 8%;
+        left: 29%;
+        width: 170px !important;
+        height: 170px !important;
     }
 
     .cta-banner-best-seller p img {
@@ -1196,7 +1197,7 @@ img.image-badge {
     .cta-banner-best-seller p span {
         font-size: 19px;
         margin-right: 130px;
-        max-width: 455px;
+        max-width: 400px;
     }
 
     .how-to-prepare {
@@ -1605,7 +1606,7 @@ img.image-badge {
     }
 
     .last-cta-banner div.last-cta-wrapper {
-        width: 100%;
+        width: 90%;
         align-items: flex-end;
         text-align: center;
         justify-content: space-around;
@@ -1657,12 +1658,14 @@ img.image-badge {
     }
 
     .cta-banner-best-seller h2 {
-        font-size: 40px;
+        font-size: 50px;
         top: 45px;
     }
-
+    .cta-banner-best-seller p span{
+        max-width: 500px;
+    }
     .cta-banner-best-seller .arrow {
-        left: 520px;
+        left: 55%;
     }
 
     .cta-banner-best-seller p {
@@ -1675,10 +1678,7 @@ img.image-badge {
         font-size: 24px;
     }
 
-    .cta-banner-best-seller img.image-badge {
-        top: 11%;
-        left: 13%;
-    }
+
 
     .product-section-grid,
     .product-journey .journey {
@@ -1772,7 +1772,7 @@ img.image-badge {
     }
 
     .cta-banner-best-seller h2 {
-        font-size: 45px;
+        font-size: 65px;
     }
 
     .cta-banner-best-seller p span,
@@ -1785,10 +1785,7 @@ img.image-badge {
         bottom: 30%;
     }
 
-    .cta-banner-best-seller img.image-badge {
-        top: 23%;
-        left: 24%;
-    }
+
 
     .product-section .title {
         margin-left: 16%;
@@ -1830,7 +1827,7 @@ img.image-badge {
     }
 
     .cta-banner-best-seller h2 {
-        font-size: 55px;
+        font-size: 75px;
     }
 
     .cta-banner-best-seller p {
@@ -1895,8 +1892,8 @@ img.image-badge {
 
     .cta-banner-best-seller .arrow {
         width: 65px;
-        bottom: 30%;
-        left: 70%;
+        bottom: 24%;
+        left: 59%;
     }
 
     .cta-banner-best-seller p span,
@@ -1908,9 +1905,7 @@ img.image-badge {
         bottom: 33%;
     }
 
-    .cta-banner-best-seller img.image-badge {
-        left: 25%;
-    }
+
 
     .product-section .title {
         margin-left: 24%;
